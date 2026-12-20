@@ -491,7 +491,7 @@ var RecentNotes_default = ((userOpts) => {
     cfg
   }) => {
     const opts = { ...defaultOptions(cfg), ...userOpts };
-    const pages = filterListedPages(allFiles).filter((p) => !opts.hideTagPages || !isTagPageSlug(p.slug)).filter((p) => !opts.hideFolderPages || !isFolderPageSlug(p.slug)).filter(opts.filter).sort(opts.sort);
+    const pages = filterListedPages(allFiles).filter((p) => !opts.hideTagPages || !isTagPageSlug(p.slug)).filter((p) => !opts.hideFolderPages || !isFolderPageSlug(p.slug)).filter(opts.filter).sort(opts.sort).sort((a, b) => (b.frontmatter?.pinned ? 1 : 0) - (a.frontmatter?.pinned ? 1 : 0));
     const remaining = Math.max(0, pages.length - opts.limit);
     const slug = fileData.slug;
     const locale = cfg.locale ?? "en-US";
