@@ -76,6 +76,9 @@ plugins:
       priority: 30
   - source: "@quartz-community/description"
     enabled: true
+    options:
+      descriptionLength: 300
+      maxDescriptionLength: 400
     order: 70
   - source: "@quartz-community/latex"
     enabled: true
@@ -218,17 +221,7 @@ plugins:
       position: footer
       priority: 50
   - source: "@quartz-community/recent-notes"
-    enabled: true
-    options:
-      title: ""
-      limit: 1000
-      showTags: false
-      hideTagPages: true
-      hideFolderPages: true
-    layout:
-      position: afterBody
-      priority: 10
-      condition: is-index
+    enabled: false
   - source: "@quartz-community/spacer"
     enabled: true
     options: {}
@@ -256,6 +249,18 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
+  - source: ./plugins/recent-notes-preview
+    enabled: true
+    options:
+      title: ""
+      limit: 1000
+      showTags: false
+      hideTagPages: true
+      hideFolderPages: true
+    layout:
+      position: afterBody
+      priority: 10
+      condition: is-index
 layout:
   groups:
     toolbar:
