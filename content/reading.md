@@ -4,7 +4,8 @@ date: 2026-12-20
 pinned: true
 ---
 - **[AI is a good scientific tool: no more but also no less](https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less)**, Dec 2026
-- 
+
+
 %%
 Add new items at the top, in this format:
 
