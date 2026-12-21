@@ -3,8 +3,22 @@ title: Reading
 date: 2026-12-20
 pinned: true
 ---
-- **[AI is a good scientific tool: no more but also no less](https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less)**, Dec 2026
+##### Read recently
+- **[AI is a good scientific tool: no more but also no less](https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less)**, [Gregor Greslehner](https://aeon.co/users/gregor-greslehner) for Aeon, read Dec 2026
+An essay that talks about Alphafold’s breakthrough in protein folding, and why this was not really a ‘solution’ to the problem, but only a part of it. Not a very new argument, but there are lots of other interesting points sprinkled throughout. 
 See [[AI-is-only-a-tool-Aeon]]
+
+- [Biology is not as hierarchical as most textbooks paint it](https://aeon.co/essays/biology-is-not-as-hierarchical-as-most-textbooks-paint-it) [Charudatta Navare](https://aeon.co/users/charudatta-navare), for Aeon, read Dec 2026
+See [[the-cell-is-not-a-factory]], and [[city-of-wisdom-Jamie-Zvirzdin]]
+
+- [The city of wisdom](https://aeon.co/essays/to-understand-physics-we-need-to-tell-and-hear-stories), Jamie Zvirzdin for Aeon, read November 2026
+Beautiful essay that talks about the importance of stories and metaphors in science! See [[city-of-wisdom-Jamie-Zvirzdin]]
+
+##### To read
+- [We are not machines](https://aeon.co/essays/we-need-new-metaphors-that-put-life-at-the-centre-of-biology), Phillip Ball for Aeon
+- [Die, selfish gene, die](https://aeon.co/essays/the-selfish-gene-is-a-great-meme-too-bad-it-s-so-wrong)
+- [Mere imitation](https://aeon.co/essays/is-ai-our-salvation-our-undoing-or-just-more-of-the-same)
+- [Geist in the machine](https://aeon.co/essays/if-we-hope-to-build-artificial-souls-where-should-we-start)
 
 
 %%
