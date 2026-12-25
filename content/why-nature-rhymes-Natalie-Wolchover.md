@@ -3,7 +3,7 @@ tags:
   - complexity
 author: "[[Natalie-Wolchover]]"
 ---
-Another beautiful essay by Natalie Wolchover, this talks about the similarities between theories and equations governing vastly different systems in nature. 
+Another [beautiful essay](https://www.quantamagazine.org/why-does-nature-rhyme-20261218/) by [Natalie Wolchover](https://www.quantamagazine.org/authors/natalie/), this talks about the similarities between theories and equations governing vastzly different systems in nature. 
 
 Some examples of this:
 * Superconductivity and the Higgs mechanism, the equations for both are more or less the same despite the energy and distance scales differing by a **trillionfold**!
