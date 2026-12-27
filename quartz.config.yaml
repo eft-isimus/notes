@@ -249,6 +249,9 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
+  - source: ./plugins/first-published-date
+    enabled: true
+    order: 6
   - source: ./plugins/recent-notes-preview
     enabled: true
     options:

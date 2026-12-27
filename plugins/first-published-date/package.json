@@ -1,0 +1,22 @@
+{
+  "name": "first-published-date",
+  "version": "1.0.0",
+  "description": "Dates notes without a date: line by when they were first committed",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": { "import": "./dist/index.js" },
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "first-published-date",
+    "displayName": "First Published Date",
+    "category": "transformer",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 6,
+    "defaultEnabled": true,
+    "defaultOptions": {}
+  }
+}
